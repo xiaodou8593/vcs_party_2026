@@ -1,0 +1,7 @@
+#vp_hunger:items/powder_rod/doc.mcfo
+
+# powder_rod临时对象
+_this:{
+	bobber_uuid:[storage vp_hunger:io bobber_uuid,String],
+	next_clock:<next_clock,int>
+}

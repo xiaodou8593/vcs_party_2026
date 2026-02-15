@@ -1,0 +1,1 @@
+$execute positioned $(x) $(y) $(z) summon marker run function standd:game/build/marker/self

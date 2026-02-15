@@ -1,0 +1,2 @@
+$bossbar set colorful_memory:time name [{"text":"即将消失的颜色:","color":"white","bold":false},{"type":"object","object":"atlas","atlas":"blocks","sprite":"block/$(block_name)"}]
+$title @a[tag=colorful_memory_alive] title {"type":"object","object":"atlas","atlas":"blocks","sprite":"block/$(block_name)"}

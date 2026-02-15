@@ -1,0 +1,1 @@
+execute as @s[tag=colorful_memory_alive] if block ~ ~-0.9 ~ minecraft:magma_block run function colorful_memory:bca/player_death

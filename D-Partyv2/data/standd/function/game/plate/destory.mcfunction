@@ -1,0 +1,1 @@
+execute at @e[type=marker,tag=d.artist.ROOT] positioned ~ ~1 ~ run function standd:game/plate/_destory

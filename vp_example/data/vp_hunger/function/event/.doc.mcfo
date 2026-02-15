@@ -1,0 +1,10 @@
+#vp_hunger:event/doc.mcfo
+
+# event临时对象
+_this:{
+	hunger_uuid:[storage vp_hunger:io hunger_uuid,String],
+	event_state:[storage vp_hunger:io event_state,String],
+	event_next:[storage vp_hunger:io event_next,String],
+	event_cd:<event_cd,int>,
+	event_timer:<event_timer,int>
+}

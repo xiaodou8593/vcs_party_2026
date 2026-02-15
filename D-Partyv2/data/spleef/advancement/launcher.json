@@ -1,0 +1,18 @@
+{
+    "criteria": {
+        "launch":{
+            "trigger": "consume_item",
+            "conditions": {
+                "item": {
+                    "items": ["amethyst_shard"],
+                    "components": {
+                        "custom_data": {"splf.launch":true}
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "spleef:items/launch_effect"
+    }
+}
