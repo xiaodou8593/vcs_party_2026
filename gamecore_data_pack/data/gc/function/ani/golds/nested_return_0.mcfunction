@@ -1,0 +1,10 @@
+execute if score ani.golds gc matches 1 run function gc:ani/golds/nested_execute_0
+execute if score ani.golds gc matches 2 run function gc:ani/golds/nested_execute_1
+execute if score ani.golds gc matches 3 run function gc:ani/golds/nested_execute_2
+execute if score ani.golds gc matches 4 run function gc:ani/golds/nested_execute_3
+execute if score ani.golds gc matches 5 run function gc:ani/golds/nested_execute_4
+execute if score ani.golds gc matches 6 run function gc:ani/golds/nested_execute_5
+execute if score ani.golds gc matches 7 run function gc:ani/golds/nested_execute_6
+execute if score ani.golds gc matches 8 run function gc:ani/golds/nested_execute_7
+execute if score ani.golds gc matches 9 run function gc:ani/golds/nested_execute_8
+execute if score ani.golds gc matches 10 run function gc:ani/golds/nested_execute_9

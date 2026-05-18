@@ -1,0 +1,1 @@
+$data modify storage vdc:pllib 0[{uid:$(uid)}].Inv[0].$(ed) set from entity @s EnderItems

@@ -1,0 +1,1 @@
+$function cmd with storage vdc:sys retriever-map[{array:$(uuidint)}]

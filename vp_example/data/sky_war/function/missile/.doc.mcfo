@@ -1,0 +1,11 @@
+#sky_war:missile/doc.mcfo
+
+# missile临时对象
+_this:{
+	target_id:<target_id,int>,
+	velocity:{
+		<vx,int,1w>,
+		<vy,int,1w>,
+		<vz,int,1w>
+	}
+}

@@ -1,0 +1,1 @@
+$data modify storage _ import.args.context set value "as $(host) positioned $(pos_x) $(pos_y) $(pos_z) rotated $(rot_x) $(rot_y)"

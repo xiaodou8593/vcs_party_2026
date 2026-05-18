@@ -31,3 +31,7 @@ item replace entity @s container.0 with minecraft:glass
 data modify entity @s transformation.translation set value [0.5f,0.5f,0.5f]
 data modify entity @s Glowing set value 1b
 team join vp_hunger_supply @s
+
+function vp_core:utils/waypoint/_new
+waypoint modify @e[tag=result,limit=1] color light_purple
+tag @e[tag=result] add vp_hunger_event_points

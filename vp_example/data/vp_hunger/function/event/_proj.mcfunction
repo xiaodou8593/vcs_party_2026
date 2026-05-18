@@ -7,3 +7,4 @@ data modify storage vp_hunger:io event_state set from storage vp_hunger:io input
 data modify storage vp_hunger:io event_next set from storage vp_hunger:io input.event_next
 execute store result score event_cd int run data get storage vp_hunger:io input.event_cd
 execute store result score event_timer int run data get storage vp_hunger:io input.event_timer
+execute store result score event_cnt int run data get storage vp_hunger:io input.event_cnt

@@ -1,0 +1,3 @@
+scoreboard players set $ban_crowd boolean 1
+execute run setblock -13 -59 9 air
+execute run setblock -13 -59 9 minecraft:oak_wall_sign{front_text:{messages:[[{"text":"\u8bbe\u7f6e","bold":true,"color":"dark_gray"},{"text":"\uff1a\u7981","color":"black","bold": false},{"text":"[\u6c11\u4f17]","color":"#8A5E06"}],[{"text":"","click_event":{"action":"run_command","command":"function dictator:settings/ban_crowd_on"}},{"text":"\u4e0d\u5141\u8bb8\u4f7f\u7528"},{"text":"[\u6c11\u4f17]","color":"#8A5E06"}],[{"text":"","click_event":{"action":"run_command","command":"playsound minecraft:entity.experience_orb.pickup player @p"}},{"text":"\u4f7f\u7528"},{"text":"[\u6c11\u4f17]","color":"#8A5E06"},{"text":"\u76f4\u63a5\u5224\u8d1f"}],{"text":"[\u5f00]","color":"green"}]}}

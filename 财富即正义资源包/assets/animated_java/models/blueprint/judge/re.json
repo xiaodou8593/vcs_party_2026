@@ -1,0 +1,48 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/judge/texture",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7, 7.5, 8],
+			"to": [9, 8.5, 8],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [10, 7.5, 7]
+			},
+			"faces": {
+				"north": {
+					"uv": [1.375, 5.4375, 1.5, 5.5],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0.0625],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [6.625, 6.125, 6.75, 6.1875],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0.0625],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [0.125, 0, 0, 0],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [0.125, 0, 0, 0],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

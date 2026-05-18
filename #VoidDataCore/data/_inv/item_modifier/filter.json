@@ -1,0 +1,14 @@
+{
+    "function": "modify_contents",
+    "component": "container",
+    "modifier": {
+        "function": "filtered",
+        "item_filter": {
+            "items":"oak_slab"
+        },
+        "modifier": {
+            "function": "set_count",
+            "count": 64
+        }
+    }
+}

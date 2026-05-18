@@ -1,0 +1,7 @@
+{
+    "criteria": {
+        "sqsp:reset_on_tickfunc":{
+            "trigger": "impossible"
+        }
+    }
+}

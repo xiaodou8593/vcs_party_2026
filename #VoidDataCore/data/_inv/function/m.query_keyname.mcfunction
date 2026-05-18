@@ -1,0 +1,1 @@
+$data modify storage _ keyname set from storage vdc:inv map.$(id)

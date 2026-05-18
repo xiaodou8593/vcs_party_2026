@@ -1,0 +1,1 @@
+$team join sqsp.$(color) @s

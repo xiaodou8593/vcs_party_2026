@@ -1,0 +1,17 @@
+{
+    "parent": "sqsp:root",
+	"criteria":{
+		"sqsp:guide/move":{
+			"trigger":"minecraft:impossible"
+		}
+	},
+	"display":{
+		"announce_to_chat":false,
+		"icon":{
+			"id":"minecraft:ender_pearl",
+			"count":1
+		},
+		"title":[{"text":"试试折跃","color":"dark_aqua","bold":true},{"text":" | ","color":"white","bold":false},{"text":"S 定位，空格触发","color":"gray","bold":false}],
+		"description":{"text":"按 S 定位，空格开始折跃。折跃后自动看向原来的视线尽头。有冷却时间。", "color": "gray"}
+	}
+}

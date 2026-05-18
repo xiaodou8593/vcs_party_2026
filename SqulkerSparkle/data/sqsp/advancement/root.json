@@ -1,0 +1,20 @@
+{
+    "criteria": {
+        "sqsp:root":{
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "icon": {
+            "id":"minecraft:light_blue_shulker_box",
+            "count": 1
+        },
+        "title": {"translate": "sqsp.adv.root.title", "fallback": "墨影烟花", "color": "blue","bold":true},
+        "description": {"translate": "sqsp.adv.root.desc","fallback": "使用墨囊射出墨水以涂鸦墙面或攻击敌人", "color": "gray"},
+        "announce_to_chat": false,
+        "background": "minecraft:block/fire_coral_block",
+        "frame": "goal",
+        "show_toast": true,
+        "hidden": false
+    }
+}

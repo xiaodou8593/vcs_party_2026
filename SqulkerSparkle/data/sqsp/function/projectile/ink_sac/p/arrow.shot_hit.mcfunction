@@ -1,0 +1,1 @@
+$execute facing ~$(ox) ~$(oy) ~$(oz) run rotate @s ~ ~

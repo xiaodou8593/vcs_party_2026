@@ -8,7 +8,11 @@ execute store result score res int if entity @a[tag=tmp,limit=1]
 
 # 状态效果
 effect give @a[tag=tmp,limit=1] minecraft:glowing 1 1 true
-effect give @a[tag=!tmp] minecraft:hunger 1 5 true
+execute if score event_cnt int matches 2 run effect give @a[tag=!tmp] minecraft:hunger 1 13 true
+execute if score event_cnt int matches 4 run effect give @a[tag=!tmp] minecraft:hunger 1 17 true
+execute if score event_cnt int matches 6 run effect give @a[tag=!tmp] minecraft:hunger 1 21 true
+execute if score event_cnt int matches 8 run effect give @a[tag=!tmp] minecraft:hunger 1 25 true
+execute if score event_cnt int matches 10.. run effect give @a[tag=!tmp] minecraft:hunger 1 29 true
 tag @a[tag=tmp] remove tmp
 
 # 刷新计时

@@ -1,0 +1,83 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/npc/head",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [5, 7, 5],
+			"to": [11, 13, 11],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 7, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [3, 6, 6, 9],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [6, 3, 9, 6],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [6, 6, 9, 9],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [0, 9, 3, 12],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [12, 3, 9, 0],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [6, 9, 3, 12],
+					"texture": "#1"
+				}
+			}
+		},
+		{
+			"from": [4.75, 6.75, 4.75],
+			"to": [11.25, 13.25, 11.25],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [8, 7, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 3, 3],
+					"texture": "#1"
+				},
+				"east": {
+					"uv": [0, 3, 3, 6],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [3, 0, 6, 3],
+					"texture": "#1"
+				},
+				"west": {
+					"uv": [3, 3, 6, 6],
+					"texture": "#1"
+				},
+				"up": {
+					"uv": [3, 9, 0, 6],
+					"texture": "#1"
+				},
+				"down": {
+					"uv": [9, 0, 6, 3],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

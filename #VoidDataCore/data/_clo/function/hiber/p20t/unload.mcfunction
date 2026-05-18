@@ -1,0 +1,1 @@
+schedule clear _clo:hiber/p20t/wake

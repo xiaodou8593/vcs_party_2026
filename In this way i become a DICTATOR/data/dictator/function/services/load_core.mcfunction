@@ -1,0 +1,1 @@
+function dictator:special_items/vote_card/init

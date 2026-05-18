@@ -3,6 +3,7 @@
 # 输入玩家为执行者
 
 gamemode survival @s
+attribute @s minecraft:waypoint_transmit_range base set 0.0
 
 # 死亡/复活设置
 function vp_core:player_space/_get

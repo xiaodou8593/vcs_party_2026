@@ -1,0 +1,24 @@
+{
+    "anvil_cost": 0,
+    "description": {"translate": "csch.enchantment.weapon.shot","fallback":"投射攻击"},
+    "max_cost": {"base": 0,"per_level_above_first": 0},
+    "min_cost": {"base": 0,"per_level_above_first": 0},
+    "max_level": 255,
+    "slots": ["any"],
+    "supported_items": "#enchantable/durability",
+    "weight": 1,
+    "effects": {
+        "post_attack": [
+            {
+                "enchanted": "attacker",
+                "affected": "victim",
+                "effect": {
+                    "type": "damage_entity",
+                    "damage_type": "sqsp:bypass",
+                    "min_damage": 20,
+                    "max_damage": 50
+                }
+            }
+        ]
+    }
+}

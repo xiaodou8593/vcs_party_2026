@@ -1,0 +1,30 @@
+{
+    "anvil_cost": 0,
+    "description": {"translate": "sqsp.inc_sac","fallback":"墨水箭"},
+    "max_cost": {"base": 0,"per_level_above_first": 0},
+    "min_cost": {"base": 0,"per_level_above_first": 0},
+    "max_level": 255,
+    "slots": ["any"],
+    "supported_items": "#enchantable/durability",
+    "weight": 1,
+    "effects": {
+        "hit_block":[
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "sqsp:projectile/ink_sac/--droplet.shot_hit.block"
+                }
+            }
+        ],
+        "post_attack": [
+            {
+                "enchanted": "attacker",
+                "affected": "victim",
+                "effect": {
+                    "type": "run_function",
+                    "function": "sqsp:projectile/ink_sac/--droplet.shot_hit.player"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,26 @@
+## 默认参数
+data modify storage _ import-default set from storage vdc:clo order-data.import-default
+    ## 快速格式
+    # i:f(abc) a->exe b->binterpret 百位数表示执行形式(exe) 十位数表示是否复解析 等等。存在该参数时，根据该参数调取不同的表格。
+    #execute if data storage _ import:{f:} ...
+data modify storage _ import-default merge from storage _ import
+data modify storage _ import set from storage _ import-default
+## 缺省参数补全 / 修改
+execute unless data storage _ import.delay if data storage _ import.after run data modify storage _ import.delay set from storage _ import.after
+execute if data storage _ import.condition run data modify storage _ import.type set value "condition"
+#execute if data storage _ import.cmds run data modify storage _ import.exe set value "cmds"
+#execute if data storage _ import.sto[3] run data modify storage _ import.exe set value "func4"
+#execute if data storage _ import.sto[15] run data modify storage _ import.exe set value "func16"
+
+    # 默认补全唯一识别码
+    scoreboard players set sign _ 0
+    execute if data storage _ import.name run scoreboard players set sign _ 1
+    execute if data storage _ import.id run scoreboard players set sign _ 2
+    execute unless data storage _ import.id run function _clo:order/import_/str_id/name-uuid
+
+## 删去重复任务
+execute if score sign _ matches 0 run function _clo:order/remove/id-cmd-clear with storage _ import
+execute if score sign _ matches 1.. run function _clo:order/remove/id-clear with storage _ import
+## 定时
+function _clo:order/import/time
+## 

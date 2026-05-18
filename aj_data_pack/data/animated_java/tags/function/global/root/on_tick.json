@@ -1,0 +1,4 @@
+{
+	"replace": false,
+	"values": ["animated_java:judge/root/on_tick", "animated_java:npc/root/on_tick"]
+}

@@ -1,0 +1,12 @@
+{
+    "values": [        
+    "#vdc:tick/outside_end",
+    "#vdc:tick/head",
+    "#vdc:tick/prio_2",
+    "#vdc:tick/prio_1",
+    "#vdc:tick/main",
+    "#vdc:tick/prio_n1",
+    "#vdc:tick/prio_n2",
+    "#vdc:tick/end"
+    ]
+}

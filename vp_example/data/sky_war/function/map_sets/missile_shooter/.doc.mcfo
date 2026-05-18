@@ -1,0 +1,10 @@
+#sky_war:map_sets/missile_shooter/doc.mcfo
+
+# missile_shooter临时对象
+_this:{
+	sw_team:<sw_team,int>,
+	CD:<CD,int>,
+	timer:<timer,int>,
+	cnt:<cnt,int>,
+	max_cnt:<max_cnt,int>
+}

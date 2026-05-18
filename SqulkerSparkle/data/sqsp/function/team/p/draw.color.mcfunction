@@ -1,0 +1,1 @@
+$data modify storage _ color set from storage : sqsp.palette[$(index)]

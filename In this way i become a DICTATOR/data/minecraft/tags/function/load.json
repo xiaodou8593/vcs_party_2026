@@ -1,0 +1,6 @@
+{
+  "values": [
+    "dictator:load_core",
+    "dropitem:load"
+  ]
+}

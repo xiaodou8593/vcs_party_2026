@@ -1,0 +1,5 @@
+{
+    "remote.SSH.httpProxy": "127.0.0.1:10808",
+    "remote.SSH.httpsProxy": "127.0.0.1:10808",
+    "github.copilot.chat.agent.thinkingTool": true
+}

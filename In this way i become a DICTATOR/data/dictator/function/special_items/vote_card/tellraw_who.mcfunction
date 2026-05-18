@@ -1,0 +1,1 @@
+$tellraw @s [$(a),{"click_event":{action:"run_command",command:"/trigger tp_trigger set $(b)"}},{"click_event":{"action":"run_command",command:"/function dictator:special_items/vote_card/tp_execute"}}]

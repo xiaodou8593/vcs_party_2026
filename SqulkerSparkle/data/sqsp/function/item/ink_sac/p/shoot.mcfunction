@@ -1,0 +1,1 @@
+$execute at @s anchored eyes run summon arrow ^ ^ ^ {Tags:["sqsp.proj"],Owner:$(Owner),Rotation:[$(rx)d,$(ry)d],Motion:[$(mx)d,$(my)d,$(mz)d],weapon:{id:bow,count:1,components:{enchantments:{"sqsp:ink_sac":1}}}}

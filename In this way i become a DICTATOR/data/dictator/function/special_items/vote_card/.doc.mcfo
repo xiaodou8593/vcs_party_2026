@@ -1,0 +1,6 @@
+#dictator:special_items/vote_card/doc.mcfo
+
+# vote_card临时对象
+_this:{
+	player_uuid:[storage dictator:io player_uuid,String]
+}

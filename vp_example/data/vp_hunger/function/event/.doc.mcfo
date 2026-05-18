@@ -6,5 +6,6 @@ _this:{
 	event_state:[storage vp_hunger:io event_state,String],
 	event_next:[storage vp_hunger:io event_next,String],
 	event_cd:<event_cd,int>,
-	event_timer:<event_timer,int>
+	event_timer:<event_timer,int>,
+	event_cnt:<event_cnt,int>
 }

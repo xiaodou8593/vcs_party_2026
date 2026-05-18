@@ -1,0 +1,4 @@
+scoreboard players set $vote_time int 60
+bossbar set dictator:vote max 60
+setblock -15 -59 9 air
+setblock -15 -59 9 oak_wall_sign{front_text:{messages:[[{"text":"","click_event":{"action":"run_command","command":"function dictator:settings/vote_medium"}},{"text":"\u8bbe\u7f6e","bold":true,"color":"dark_gray"},{"text":"\uff1a"},{"text":"\u767d\u5929","color":"aqua"},{"text":"\u65f6\u957f"}],[{"text":"","click_event":{"action":"run_command","command":"playsound minecraft:entity.experience_orb.pickup player @p"}},{"text":"\u8bbe\u7f6e"},{"text":"\u767d\u5929","color":"aqua"},{"text":"\u7684\u6301\u7eed\u65f6\u95f4"}],{"text":""},{"text":"[\u77ed]-60s","color":"red"}]}}

@@ -7,6 +7,10 @@
 execute if data storage vp_core:io {game_state:"prepare done"} run return run data modify storage vp_core:io game_state set value "prepared"
 schedule function vp_hunger:_build_async_main 1t replace
 
+# 清理过多砂砾
+execute store result score temp_cnt int if entity @e[type=falling_block,tag=]
+execute if score temp_cnt int matches 500.. run kill @e[type=falling_block,tag=]
+
 # 临时对象入栈
 function vp_hunger:_push
 

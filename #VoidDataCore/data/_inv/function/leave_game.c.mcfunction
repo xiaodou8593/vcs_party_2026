@@ -1,0 +1,1 @@
+execute if score inv VMR matches 1.. run function _inv:leave_game

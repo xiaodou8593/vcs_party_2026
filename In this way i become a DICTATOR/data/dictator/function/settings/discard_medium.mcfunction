@@ -1,0 +1,4 @@
+scoreboard players set $discard_time int 180
+bossbar set dictator:discard max 180
+setblock -16 -59 9 air
+setblock -16 -59 9 oak_wall_sign{front_text:{messages:[[{"text":"","click_event":{"action":"run_command","command":"function dictator:settings/discard_long"}},{"text":"\u8bbe\u7f6e","bold":true,"color":"dark_gray"},{"text":"\uff1a"},{"text":"\u9ed1\u591c","color":"dark_blue"},{"text":"\u65f6\u957f"}],[{"text":"","click_event":{"action":"run_command","command":"playsound minecraft:entity.experience_orb.pickup player @p"}},{"text":"\u8bbe\u7f6e"},{"text":"\u9ed1\u591c","color":"dark_blue"},{"text":"\u7684\u6301\u7eed\u65f6\u95f4"}],{"text":""},{"text":"[\u4e2d]-180s","color":"yellow"}]}}

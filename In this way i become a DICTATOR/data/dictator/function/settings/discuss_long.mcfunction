@@ -1,0 +1,4 @@
+scoreboard players set $discuss_time int 300
+bossbar set dictator:discuss max 300
+setblock -14 -59 9 air
+setblock -14 -59 9 oak_wall_sign{front_text:{messages:[[{"text":"","click_event":{"action":"run_command","command":"function dictator:settings/discuss_short"}},{"text":"\u8bbe\u7f6e","bold":true,"color":"dark_gray"},{"text":"\uff1a"},{"text":"\u6e05\u6668","color":"gray"},{"text":"\u65f6\u957f"}],[{"text":"","click_event":{"action":"run_command","command":"playsound minecraft:entity.experience_orb.pickup player @p"}},{"text":"\u8bbe\u7f6e"},{"text":"\u6e05\u6668","color":"gray"},{"text":"\u7684\u6301\u7eed\u65f6\u95f4"}],{"text":""},{"text":"[\u957f]-300s","color":"green"}]}}

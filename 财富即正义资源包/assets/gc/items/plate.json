@@ -1,0 +1,91 @@
+{
+    "model": {
+        "type": "minecraft:range_dispatch",
+        "index": 0,
+        "entries": [
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate"
+                },
+                "threshold": 0
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate1"
+                },
+                "threshold": 1
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate2"
+                },
+                "threshold": 2
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate3"
+                },
+                "threshold": 3
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate4"
+                },
+                "threshold": 4
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate5"
+                },
+                "threshold": 5
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate6"
+                },
+                "threshold": 6
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate7"
+                },
+                "threshold": 7
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate8"
+                },
+                "threshold": 8
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate9"
+                },
+                "threshold": 9
+            },
+            {
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "gc:item/plate10"
+                },
+                "threshold": 10
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "gc:item/plate"
+        },
+        "property": "minecraft:custom_model_data",
+        "scale": 1
+    }
+}

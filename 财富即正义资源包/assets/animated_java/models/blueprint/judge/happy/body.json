@@ -1,0 +1,8 @@
+{
+	"parent": "animated_java:blueprint/judge/body",
+	"textures": {
+		"1": "animated_java:blueprint/judge/happyver",
+		"3": "animated_java:blueprint/judge/happyver",
+		"4": "animated_java:blueprint/judge/happyver"
+	}
+}

@@ -1,0 +1,1 @@
+$data remove storage vdc:clo order[{timeslot:[$(time)]}].mission[0][{id:"$(id)"}]

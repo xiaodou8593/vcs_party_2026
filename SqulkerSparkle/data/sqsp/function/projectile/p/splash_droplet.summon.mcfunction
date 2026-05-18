@@ -1,0 +1,1 @@
+$summon arrow ^ ^ ^ {Owner:$(owner),Tags:[sqsp.proj],Rotation:[$(rx)d,$(ry)d],Motion:[$(mx)d,$(my)d,$(mz)d],weapon:{id:bow,count:1,components:{enchantments:{"sqsp:droplet":1}}}}

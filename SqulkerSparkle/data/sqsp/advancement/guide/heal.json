@@ -1,0 +1,22 @@
+{
+    "parent": "sqsp:root",
+	"criteria":{
+		"sqsp:guide/heal":{
+			"trigger":"minecraft:entity_hurt_player",
+			"conditions":{
+				"player":{
+					"nbt":"{Tags:[\"sqsp_player\"]}"
+				}
+			}
+		}
+	},
+	"display":{
+		"announce_to_chat":false,
+		"icon":{
+			"id":"minecraft:heartbreak_pottery_sherd",
+			"count":1
+		},
+		"title":[{"text":"你受伤了","color":"red","bold":true},{"text":" | ","color":"white","bold":false},{"text":"站在涂鸦上回血","color":"gray","bold":false}],
+		"description":{"text":"站在与自身颜色相同的涂鸦色块上可以缓慢恢复血量", "color": "gray"}
+	}
+}

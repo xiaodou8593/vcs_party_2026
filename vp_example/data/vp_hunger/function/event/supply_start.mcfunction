@@ -1,6 +1,8 @@
 #vp_hunger:event/supply_start
 # vp_hunger:event/waiting调用
 
+scoreboard players add event_cnt int 1
+
 execute as @a at @s run playsound minecraft:block.note_block.pling player @s ~ ~ ~ 1.0 2.0
 
 # 生成地图物资点

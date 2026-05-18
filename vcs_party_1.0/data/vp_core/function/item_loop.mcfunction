@@ -2,7 +2,7 @@
 # vp_core:iter_player调用
 
 data modify storage vp_core:io item_instance_dump set from storage vp_core:io item_instance[0].components."minecraft:custom_data".item_instance
-execute store result score temp_slot int run data get storage vp_core:io item_instance_dump.Slot
+execute store result score temp_slot int run data get storage vp_core:io item_instance[0].Slot
 data modify storage vp_core:io this_item set from storage vp_core:io item_instance[0]
 function vp_core:item_instance_call
 

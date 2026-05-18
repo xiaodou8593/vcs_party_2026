@@ -1,0 +1,1 @@
+$execute on vehicle on passengers if entity @s[tag=hitbox] at @s if block ^ ^ ^-1 #sqsp:ink/$(color) on vehicle on passengers if entity @s[type=player] run effect give @s regeneration 3

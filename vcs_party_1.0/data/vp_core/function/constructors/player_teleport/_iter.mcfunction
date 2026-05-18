@@ -3,7 +3,7 @@
 # 输出entity @e[tag=vp_instance]
 
 # 获取传送玩家
-tag @a[tag=vp_teleporting,limit=1] add tmp
+tag @a[tag=vp_teleporting,limit=1,sort=random] add tmp
 # 访问位置
 data modify entity @s Pos set from storage vp_core:io tp_points[0]
 execute at @s run tp @a[tag=tmp,limit=1] ~ ~ ~

@@ -1,0 +1,5 @@
+{
+    "function": "set_name",
+    "entity": "this",
+    "name": {"nbt":"raw","storage": "_","interpret": false}
+}

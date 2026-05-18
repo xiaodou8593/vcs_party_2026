@@ -1,0 +1,13 @@
+{
+    "parent": "sqsp:reset_on_tickfunc",
+    "criteria": {
+        "csch:act/using_item":{
+            "trigger": "using_item",
+            "conditions": {
+            }
+        }
+    },
+    "rewards": {
+        "function": "sqsp:pl_items/--using.offhand"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "parent": "sqsp:root",
+	"criteria":{
+		"sqsp:guide/heal":{
+			"trigger":"minecraft:entity_hurt_player",
+			"conditions":{
+				"player":{
+					"nbt":"{Tags:[\"sqsp_player\"]}"
+				}
+			}
+		}
+	},
+	"display":{
+		"announce_to_chat":false,
+		"icon":{
+			"id":"minecraft:packed_ice",
+			"count":1
+		},
+		"title":[{"text":"触腕冰冷","color":"#56c8f5","bold":true},{"text":" | ","color":"white","bold":false},{"text":"受到缓慢冻伤","color":"gray","bold":false}],
+		"description":{"text":"站在冰块上会受到 1hp/3s 的缓慢霜冻伤害。", "color": "gray"}
+	}
+}

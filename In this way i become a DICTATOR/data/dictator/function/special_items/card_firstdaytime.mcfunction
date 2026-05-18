@@ -1,0 +1,1 @@
+give @s carrot_on_a_stick[custom_data={cardtype:8},item_model="vote",item_name={"color":"dark_green","text":"【投票】"},lore=['\u00a7b白天\u00a7f若想要\u00a72投票\u00a7f请对着某个玩家右键使用这张卡，','\u00a7f这样就可以增加一张指定玩家的选票，','\u00a7f请站稳后使用此牌，避免误操作']]

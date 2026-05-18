@@ -1,0 +1,3 @@
+#每个白天都给
+give @s carrot_on_a_stick[custom_data={cardtype:8},item_model="vote",item_name={"color":"dark_green","text":"【投票】"},lore=['\u00a7b白天\u00a7f若想要\u00a72投票\u00a7f请对着某个玩家右键使用这张卡，','\u00a7f这样就可以增加一张指定玩家的选票，','\u00a7f请站稳后使用此牌，避免误操作']]
+give @s carrot_on_a_stick[custom_data={cardtype:9},item_model="abstain",item_name={"color":"dark_red","text":"【弃票】"},lore=['\u00a7b白天\u00a7f若想要\u00a74弃票\u00a7f请对着某个玩家右键使用这张卡，','\u00a7f如果对着空气相当于对着自己，','\u00a7f这样就可以移除一张指定玩家的选票，','\u00a7f请站稳后使用此牌，避免误操作','\u00a7f\u00a7l注意：若使用此卡，将在\u00a71夜晚\u00a7f明牌弃牌！']]

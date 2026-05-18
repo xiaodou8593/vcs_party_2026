@@ -1,0 +1,21 @@
+{
+    "values": [
+        "stone",
+        "cobblestone",
+        "#logs",
+        "#fences",
+        "#planks",
+        "chest",
+        "#copper_chests",
+        "barrel",
+        "bamboo_block",
+        "bamboo_planks",
+        "deepslate",
+        "dropper",
+        "obsidian",
+        "#jokeygame:furnace",
+        "crafting_table",
+        "ice",
+        "blue_ice"
+    ]
+}

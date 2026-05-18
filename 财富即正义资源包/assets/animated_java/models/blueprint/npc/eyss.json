@@ -1,0 +1,51 @@
+{
+	"textures": {
+		"1": "animated_java:blueprint/npc/head",
+		"particle": "minecraft:item/pufferfish"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [9, 7, 8],
+			"to": [10, 9, 8],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [9, 7, 7]
+			},
+			"faces": {
+				"north": {
+					"uv": [12.5, 10.5, 13, 11.5],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [0, 0, 0.5, 1],
+					"texture": "#1"
+				}
+			}
+		},
+		{
+			"from": [6, 7, 8],
+			"to": [7, 9, 8],
+			"rotation": {
+				"angle": 0,
+				"axis": "y",
+				"origin": [6, 7, 7]
+			},
+			"faces": {
+				"north": {
+					"uv": [12.5, 10.5, 13, 11.5],
+					"texture": "#1"
+				},
+				"south": {
+					"uv": [0, 0, 0.5, 1],
+					"texture": "#1"
+				}
+			}
+		}
+	]
+}

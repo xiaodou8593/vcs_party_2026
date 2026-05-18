@@ -1,0 +1,1 @@
+$scoreboard players remove $(covered_color) sqsp.data 1

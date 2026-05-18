@@ -1,0 +1,1 @@
+function sqsp:cmd with entity @s SelectedItem.components."minecraft:custom_data".use

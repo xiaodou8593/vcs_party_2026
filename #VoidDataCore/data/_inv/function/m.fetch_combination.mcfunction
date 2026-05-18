@@ -1,0 +1,1 @@
+$data modify storage _ combination set from storage vdc:inv combinations.$(id)

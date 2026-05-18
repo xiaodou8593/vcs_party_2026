@@ -15,6 +15,7 @@ scoreboard players set 12 int 12
 scoreboard players set 14 int 14
 scoreboard players set 27 int 27
 scoreboard players set 48 int 48
+scoreboard players set 60 int 60
 scoreboard players set 64 int 64
 scoreboard players set 3600 int 3600
 

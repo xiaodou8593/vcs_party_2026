@@ -1,0 +1,4 @@
+{
+	"replace": false,
+	"values": ["animated_java:judge/on_load", "animated_java:npc/on_load"]
+}

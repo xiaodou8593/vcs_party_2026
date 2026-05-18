@@ -1,0 +1,7 @@
+#sky_war:map_sets/chest/doc.mcfo
+
+# chest临时对象
+_this:{
+	sw_team:<sw_team,int>,
+	locked:<locked,int>
+}

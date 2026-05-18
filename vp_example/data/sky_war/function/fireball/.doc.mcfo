@@ -1,0 +1,11 @@
+#sky_war:fireball/doc.mcfo
+
+# fireball临时对象
+_this:{
+	velocity:{
+		<vx,int,1w>,
+		<vy,int,1w>,
+		<vz,int,1w>
+	},
+	killtime:<killtime,int>
+}

@@ -1,0 +1,8 @@
+{
+	"parent": "animated_java:blueprint/judge/head",
+	"textures": {
+		"1": "animated_java:blueprint/judge/hw",
+		"2": "animated_java:blueprint/judge/hw",
+		"4": "animated_java:blueprint/judge/hw"
+	}
+}

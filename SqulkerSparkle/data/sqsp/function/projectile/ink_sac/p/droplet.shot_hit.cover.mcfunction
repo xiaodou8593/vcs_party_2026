@@ -1,0 +1,2 @@
+execute if block ~ ~ ~ #sqsp:ink if function sqsp:projectile/ink_sac/p/droplet.shot_hit.cover.reco run function sqsp:projectile/ink_sac/p/droplet.shot_hit.cover.count with storage _
+    #tellraw @a {nbt:covered_color,storage:_}

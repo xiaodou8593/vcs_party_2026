@@ -1,0 +1,1 @@
+return run function cmd with storage _ clo.action.condition

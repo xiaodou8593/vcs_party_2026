@@ -1,0 +1,4 @@
+整合的时候一定要让游戏进入时加载#minecraft:load
+或者dictator:load
+1.5 -60 5.5主大厅坐标
+请仔细看#spring2023:leave里的函数！

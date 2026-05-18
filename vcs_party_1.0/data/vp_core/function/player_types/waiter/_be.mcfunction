@@ -2,6 +2,7 @@
 # 成为游戏者
 # 传入玩家为执行者
 
+tag @s remove vp_winner
 tag @s remove vp_player
 tag @s remove vp_gamer
 tag @s remove vp_watcher

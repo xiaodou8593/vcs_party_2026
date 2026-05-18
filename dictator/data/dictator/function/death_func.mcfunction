@@ -1,0 +1,3 @@
+#dictator:death_func
+# 死亡动作
+

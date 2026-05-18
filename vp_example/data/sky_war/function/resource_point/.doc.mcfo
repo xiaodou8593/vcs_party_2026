@@ -1,0 +1,10 @@
+#sky_war:resource_point/doc.mcfo
+
+# resource_point临时对象
+_this:{
+	resource_item:[storage sky_war:io resource_item,Compound],
+	resource_base:[storage sky_war:io resource_base,String],
+	CD:<resource_cd,int>,
+	timer:<resource_timer,int>,
+	max_count:<max_count,int>
+}
